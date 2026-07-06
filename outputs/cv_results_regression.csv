@@ -1,0 +1,8 @@
+Model,R² Mean,R² Std,MAE Mean,MAE Std
+Random Forest,0.9312,0.0042,4031.79,164.71
+Gradient Boosting,0.9214,0.0059,5420.15,249.74
+Linear Regression,0.884,0.0036,7255.62,163.79
+Lasso Regression,0.884,0.0036,7255.55,163.78
+Ridge Regression,0.884,0.0036,7254.97,163.59
+K-Nearest Neighbors,0.7093,0.0141,11256.79,228.27
+Support Vector Machine,0.0706,0.1011,20417.23,918.06

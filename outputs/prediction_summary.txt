@@ -1,0 +1,26 @@
+============================================================
+  MOBILE PRICE PREDICTION – INFERENCE SUMMARY
+============================================================
+
+Model                : Logistic Regression
+Timestamp            : 2026-05-08 12:11:46
+Total Predictions    : 1000
+Features Used        : 24
+
+Prediction Distribution:
+  Very High       261  ( 26.1%)
+  Low             257  ( 25.7%)
+  High            254  ( 25.4%)
+  Medium          228  ( 22.8%)
+
+Confidence Statistics:
+  Mean      : 0.8568
+  Std Dev   : 0.1391
+  Min       : 0.5016
+  Max       : 1.0000
+
+Output Files:
+  - predictions.csv (predictions with confidence)
+  - model_metadata.json (model info & config)
+  - feature_importance.csv (feature rankings)
+  - prediction_summary.txt (this file)

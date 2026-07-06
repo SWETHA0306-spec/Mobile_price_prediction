@@ -1,0 +1,39 @@
+{
+  "model_name": "Logistic Regression",
+  "num_features": 24,
+  "num_predictions": 1000,
+  "timestamp": "2026-05-08T12:11:46.952055",
+  "prediction_distribution": {
+    "Very High": 261,
+    "Low": 257,
+    "High": 254,
+    "Medium": 228
+  },
+  "avg_confidence": 0.8568,
+  "features_used": [
+    "Battery_Power",
+    "Clock_Speed",
+    "FC",
+    "Int_Memory",
+    "Mobile_D",
+    "Mobile_W",
+    "Cores",
+    "PC",
+    "Pixel_H",
+    "Pixel_W",
+    "Ram",
+    "Screen_H",
+    "Screen_W",
+    "Talk_Time",
+    "Four_G",
+    "Three_G",
+    "Touch_Screen",
+    "Dual_SIM",
+    "Bluetooth",
+    "WiFi",
+    "Screen_Area",
+    "Total_Pixels",
+    "RAM_Per_Core",
+    "Connectivity_Score"
+  ]
+}

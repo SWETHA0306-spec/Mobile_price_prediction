@@ -1,0 +1,40 @@
+{
+  "model_name": "Random Forest",
+  "task": "Regression (Actual Price Prediction)",
+  "num_features": 24,
+  "num_predictions": 1000,
+  "timestamp": "2026-05-08T12:14:56.194460",
+  "price_statistics": {
+    "mean": 40666.72,
+    "median": 38325.0,
+    "std": 25280.86,
+    "min": 10000.0,
+    "max": 80000.0
+  },
+  "features_used": [
+    "Battery_Power",
+    "Clock_Speed",
+    "FC",
+    "Int_Memory",
+    "Mobile_D",
+    "Mobile_W",
+    "Cores",
+    "PC",
+    "Pixel_H",
+    "Pixel_W",
+    "Ram",
+    "Screen_H",
+    "Screen_W",
+    "Talk_Time",
+    "Four_G",
+    "Three_G",
+    "Touch_Screen",
+    "Dual_SIM",
+    "Bluetooth",
+    "WiFi",
+    "Screen_Area",
+    "Total_Pixels",
+    "RAM_Per_Core",
+    "Connectivity_Score"
+  ]
+}

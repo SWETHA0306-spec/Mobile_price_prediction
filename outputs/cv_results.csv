@@ -1,0 +1,7 @@
+Model,CV Mean,CV Std,CV Min,CV Max
+Logistic Regression,0.954,0.0012,0.9525,0.955
+Gradient Boosting,0.911,0.0142,0.895,0.9325
+Support Vector Machine,0.8935,0.009,0.8825,0.905
+Random Forest,0.88,0.0214,0.855,0.9175
+Decision Tree,0.851,0.0187,0.8175,0.8675
+K-Nearest Neighbors,0.5895,0.0097,0.5725,0.6

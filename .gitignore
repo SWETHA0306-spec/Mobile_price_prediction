@@ -1,0 +1,10 @@
+**/node_modules/
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.agents/
+.gemini/
+

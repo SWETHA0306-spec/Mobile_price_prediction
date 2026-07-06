@@ -1,0 +1,28 @@
+============================================================
+  MOBILE PRICE PREDICTION - PRICE ESTIMATION SUMMARY
+============================================================
+
+Model                : Random Forest
+Task                 : Regression (Actual Price Prediction)
+Timestamp            : 2026-05-08 12:14:56
+Total Predictions    : 1000
+Features Used        : 24
+
+Price Statistics (INR):
+  Mean          : ₹40666.72
+  Median        : ₹38325.00
+  Std Dev       : ₹25280.86
+  Min           : ₹10000.00
+  Max           : ₹80000.00
+
+Price Category Distribution:
+  Very High       268  ( 26.8%)
+  High            251  ( 25.1%)
+  Medium          248  ( 24.8%)
+  Low             233  ( 23.3%)
+
+Output Files:
+  - price_predictions.csv (with actual prices)
+  - model_metadata_regression.json (model info)
+  - feature_importance_regression.csv (feature rankings)
+  - price_prediction_summary.txt (this file)
